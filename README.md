@@ -36,7 +36,7 @@ $\color{#FFF1C1}\textsf{ Forsaken }$
 
 $\color{#F7D96F}\textsf{ Phighting }$
 
-$\color{#ffeca5}\textsf{ MayMadness 2012 }$
+$\color{#ffeca5}\textsf{ MayMadness 2012 & April Fools 2012 }$
 
 $\color{#FFF1C1}\textsf{ Bluuworld }$
 
@@ -58,7 +58,11 @@ $\color{#ffeca5}\textsf{ itzskeetplayz }$
 
 $\color{#FFF1C1}\textsf{ WAAPP }$
 
-$\color{#F7D96F}\textsf{ SFAWTDE }$</p>
+$\color{#F7D96F}\textsf{ SFAWTDE }$
+
+$\color{#ffeca5}\textsf{ Deltarune }$
+
+$\color{#FFF1C1}\textsf{ TMIRB }$</p>
 </details>
 
 </details>
