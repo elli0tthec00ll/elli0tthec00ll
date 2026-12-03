@@ -54,7 +54,7 @@ $\color{#FFF1C1}\textsf{ Let Him Go }$
 
 $\color{#F7D96F}\textsf{ Written In The Locker Room }$
 
-$\color{#ffeca5}\textsf{ itzskeet_playz }$
+$\color{#ffeca5}\textsf{ itzskeetplayz }$
 
 $\color{#FFF1C1}\textsf{ WAAPP }$
 
