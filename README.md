@@ -1,4 +1,4 @@
-> $\color{#F7D96F}\huge\textsf{ ALYSSA : " Girl relax , we've got it under control ! " }$
+> $\color{#F7D96F}\huge\textsf{ Best viewed on pc with dark mode ! }$
 
 $\color{#ffeca5}\textsf{ This is a work in progress ! }$
 
@@ -46,13 +46,19 @@ $\color{#ffeca5}\textsf{ Cookie Run Kindom }$
 
 $\color{#FFF1C1}\textsf{ The Amazing Digital Circus }$
 
-$\color{#F7D96F}\textsf{ Roblox Admins }$
+$\color{#F7D96F}\textsf{ Roblox Admins , hackers , exploiters }$
 
 $\color{#ffeca5}\textsf{ Sonic }$
 
 $\color{#FFF1C1}\textsf{ Let Him Go }$
 
-$\color{#F7D96F}\textsf{ Written In The Locker Room }$</p>
+$\color{#F7D96F}\textsf{ Written In The Locker Room }$
+
+$\color{#ffeca5}\textsf{ itzskeet_playz }$
+
+$\color{#FFF1C1}\textsf{ WAAPP }$
+
+$\color{#F7D96F}\textsf{ SFAWTDE }$</p>
 </details>
 
 </details>
